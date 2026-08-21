@@ -1,0 +1,6 @@
+{
+  "name": "NoolNest Online Book Store",
+  "description": "A full-stack Online Book Store with React frontend, Node.js/Express backend, Supabase PostgreSQL, JWT auth, cart, checkout, order tracking, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
